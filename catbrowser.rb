@@ -6,7 +6,7 @@ cask "catbrowser" do
   url "https://github.com/redcat243/redcat243.github.io/releases/download/v1.0.0.0/CatBrowser.zip"
   
   # This is your actual repository link
-  homepage "https://github.com/redcat243/redcat243.github.io"
+  homepage "https://github.com/redcat243/redcat243.github.io/releases"
   
   name "CatBrowser"
   desc "Lightweight tab-less browser for macOS Monterey"
