@@ -10,7 +10,7 @@ cask "catbrowser" do
   
   name "CatBrowser"
   desc "Lightweight tab-less browser for macOS Monterey"
-  depends_on macos: ">= :monterey"
+  depends_on macos: ">= :monterey <= :15"
   
   app "CatBrowser.app"
 end
